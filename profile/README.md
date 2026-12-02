@@ -8,7 +8,7 @@
 
 Servicios y consultoría de TI desde Sevilla.
 
-[🌐 dmg.business](https://dmg.business) · [✉️ soporte@mypanelhost.com](mailto:soporte@mypanelhost.com) · [in LinkedIn](https://www.linkedin.com/company/70755099/)
+[🌐 dmg.business](https://dmg.business) · [✉️ hola@dmg.business](mailto:hola@dmg.business) · [in LinkedIn](https://www.linkedin.com/company/70755099/)
 
 </div>
 
@@ -30,4 +30,4 @@ Digital Media Group es un holding de marcas digitales. Creamos nuevas ideas y co
 
 ## Hablemos
 
-¿Hablamos de tu proyecto? Visita [dmg.business](https://dmg.business) o escríbenos a [soporte@mypanelhost.com](mailto:soporte@mypanelhost.com).
+¿Hablamos de tu proyecto? Visita [dmg.business](https://dmg.business) o escríbenos a [hola@dmg.business](mailto:hola@dmg.business).
