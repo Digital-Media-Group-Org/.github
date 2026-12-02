@@ -6,7 +6,7 @@
 
 **Piénsalo. Créalo. Hazlo crecer.**
 
-Servicios y consultoría de TI desde Sevilla.
+Servicios y consultoría de TI para el mundo.
 
 [🌐 dmg.business](https://dmg.business) · [✉️ hola@dmg.business](mailto:hola@dmg.business) · [in LinkedIn](https://www.linkedin.com/company/70755099/)
 
